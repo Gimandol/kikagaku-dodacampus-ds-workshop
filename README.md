@@ -72,7 +72,7 @@ kikagaku x dodacampus workshop/
 
 ## 문서 (`docs/`)
 
-- [`portfolio_summary.md`](docs/portfolio_summary.md): 포트폴리오용 분석 요약 리포트 — **Case Study 1**(마케팅 캠페인 전환율 64,000건 요인 분석), **Case Study 2**(호텔 Web 리뷰 10,000건 만족도 개선 우선순위 제안), 워크샵 전체 실습 기술 스택 정리
+- [`portfolio_summary.md`](docs/portfolio_summary.md): 포트폴리오용 분석 요약 리포트 — **Case Study 1**(호텔 Web 리뷰 10,000건 만족도 개선 우선순위 제안), **Case Study 2**(마케팅 캠페인 전환율 64,000건 요인 분석), 워크샵 전체 실습 기술 스택 정리
 - `最終発表_ブレイクアウトルーム内進行表.pdf`: 최종 발표 브레이크아웃 룸 진행표
 
 ---
